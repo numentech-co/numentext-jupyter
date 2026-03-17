@@ -1,0 +1,18 @@
+{
+  "name": "jupyter",
+  "version": "0.1.0",
+  "description": "Jupyter notebook viewer and cell execution for NumenText",
+  "min_version": "1.0.0",
+  "file_types": [".ipynb"],
+  "commands": [
+    {"id": "jupyter.run_cell", "title": "Run Cell", "shortcut": "Shift+Enter"},
+    {"id": "jupyter.run_all", "title": "Run All Cells"},
+    {"id": "jupyter.insert_above", "title": "Insert Cell Above"},
+    {"id": "jupyter.insert_below", "title": "Insert Cell Below"},
+    {"id": "jupyter.delete_cell", "title": "Delete Cell"},
+    {"id": "jupyter.toggle_type", "title": "Toggle Cell Type"}
+  ],
+  "panels": [
+    {"name": "jupyter.notebook", "position": "bottom"}
+  ]
+}
